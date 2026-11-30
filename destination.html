@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore top travel destinations with GoVibez — heritage cities, beaches, mountains and more.">
+    <title>Destinations — GoVibez</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container py-3">
+
+        <!-- ============ NAVBAR ============ -->
+        <nav class="navbar gv-navbar sticky-top mb-4" aria-label="Main navigation">
+            <div class="container-fluid px-2">
+                <a class="navbar-brand" href="index.html">GoVibez</a>
+                <ul class="nav gv-navbar-links align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="destination.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="JS/about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a href="signin.html" class="btn btn-outline-primary btn-sm">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- ============ PAGE HERO ============ -->
+        <section class="gv-section gv-reveal">
+            <div class="gv-page-hero">
+                <span class="badge bg-light text-dark mb-3">🧭 Destinations</span>
+                <h1>Top Destinations</h1>
+                <p>Explore amazing destinations with GoVibez Travel App — from heritage cities to tropical escapes.</p>
+            </div>
+        </section>
+
+        <!-- ============ SEARCH & FILTERS ============ -->
+        <section class="gv-section pt-0">
+            <div class="container">
+                <div class="gv-search mb-4 gv-reveal">
+                    <input type="search" class="form-control" id="destSearch" placeholder="🔍 Search destinations… (e.g. Goa, Kerala, Manali)">
+                </div>
+
+                <div class="d-flex flex-wrap justify-content-center gap-2 mb-4 gv-reveal" id="destFilters">
+                    <button type="button" class="gv-filter-pill active" data-filter="all">All</button>
+                    <button type="button" class="gv-filter-pill" data-filter="heritage">Heritage</button>
+                    <button type="button" class="gv-filter-pill" data-filter="beach">Beach</button>
+                    <button type="button" class="gv-filter-pill" data-filter="mountain">Mountain</button>
+                    <button type="button" class="gv-filter-pill" data-filter="backwater">Backwater</button>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="destGrid">
+                    <!-- Agra -->
+                    <div class="col" data-category="heritage" data-name="agra taj mahal mughal">
+                        <div class="card gv-card">
+                            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1280px-Taj_Mahal_%28Edited%29.jpeg"
+                                class="card-img-top" alt="Taj Mahal, Agra">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h4 class="card-title mb-0">Agra</h4>
+                                    <span class="gv-rating">★ 4.8</span>
+                                </div>
+                                <p class="card-text">Visit the Taj Mahal and explore the rich Mughal history of Agra.</p>
+                                <span class="badge bg-secondary align-self-start mb-3">Heritage</span>
+                                <a href="booking.html" class="btn btn-outline-primary btn-sm mt-auto">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Goa -->
+                    <div class="col" data-category="beach" data-name="goa beach forts nightlife">
+                        <div class="card gv-card">
+                            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Goa beach">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h4 class="card-title mb-0">Goa</h4>
+                                    <span class="gv-rating">★ 4.7</span>
+                                </div>
+                                <p class="card-text">The ultimate tourist spot — sun-kissed beaches, forts and vibrant nightlife.</p>
+                                <span class="badge bg-info align-self-start mb-3">Beach</span>
+                                <a href="booking.html" class="btn btn-outline-primary btn-sm mt-auto">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Jaipur -->
+                    <div class="col" data-category="heritage" data-name="jaipur pink city forts palaces">
+                        <div class="card gv-card">
+                            <img src="https://media.istockphoto.com/id/1135820309/photo/amber-fort-and-maota-lake-jaipur-rajasthan-india.jpg?s=612x612&w=0&k=20&c=raUKDB1Mris9Z7SjvuuTieZRzF2-CaKukGvTC8t1kuo="
+                                class="card-img-top" alt="Amber Fort, Jaipur">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h4 class="card-title mb-0">Jaipur</h4>
+                                    <span class="gv-rating">★ 4.6</span>
+                                </div>
+                                <p class="card-text">Explore the Pink City along with its magnificent forts and palaces.</p>
+                                <span class="badge bg-secondary align-self-start mb-3">Heritage</span>
+                                <a href="booking.html" class="btn btn-outline-primary btn-sm mt-auto">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Manali -->
+                    <div class="col" data-category="mountain" data-name="manali himalaya snow mountains adventure">
+                        <div class="card gv-card">
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Manali mountains">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h4 class="card-title mb-0">Manali</h4>
+                                    <span class="gv-rating">★ 4.9</span>
+                                </div>
+                                <p class="card-text">Snow-capped peaks, paragliding and cozy cafés in the heart of the Himalayas.</p>
+                                <span class="badge bg-success align-self-start mb-3">Mountain</span>
+                                <a href="booking.html" class="btn btn-outline-primary btn-sm mt-auto">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kerala -->
+                    <div class="col" data-category="backwater" data-name="kerala backwaters houseboat ayurveda">
+                        <div class="card gv-card">
+                            <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Kerala backwaters">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h4 class="card-title mb-0">Kerala</h4>
+                                    <span class="gv-rating">★ 4.8</span>
+                                </div>
+                                <p class="card-text">Cruise the tranquil backwaters, relax on palm-fringed beaches and rejuvenate with Ayurveda.</p>
+                                <span class="badge bg-warning text-dark align-self-start mb-3">Backwater</span>
+                                <a href="booking.html" class="btn btn-outline-primary btn-sm mt-auto">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kashmir -->
+                    <div class="col" data-category="mountain" data-name="kashmir dal lake shikara mountains">
+                        <div class="card gv-card">
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Kashmir valley">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h4 class="card-title mb-0">Kashmir</h4>
+                                    <span class="gv-rating">★ 4.9</span>
+                                </div>
+                                <p class="card-text">Dal Lake shikaras, Mughal gardens and some of the most beautiful landscapes on Earth.</p>
+                                <span class="badge bg-success align-self-start mb-3">Mountain</span>
+                                <a href="booking.html" class="btn btn-outline-primary btn-sm mt-auto">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="text-center text-muted mt-4 d-none" id="noResults">No destinations found. Try a different search or filter.</p>
+            </div>
+        </section>
+
+        <!-- ============ FOOTER ============ -->
+        <footer class="gv-footer mt-4">
+            <div class="container py-5">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <h5 class="mb-3">GoVibez</h5>
+                        <p class="mb-0">Your trusted travel companion for unforgettable journeys. Simple booking, best prices, 24/7 support.</p>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <h5>Explore</h5>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2"><a href="index.html">Home</a></li>
+                            <li class="mb-2"><a href="destination.html">Destinations</a></li>
+                            <li class="mb-2"><a href="packages.html">Packages</a></li>
+                            <li class="mb-2"><a href="booking.html">Booking</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <h5>Support</h5>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+                            <li class="mb-2"><a href="#">FAQs</a></li>
+                            <li class="mb-2"><a href="#">Cancellation</a></li>
+                            <li class="mb-2"><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h5>Get in Touch</h5>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2">📧 hello@govibez.com</li>
+                            <li class="mb-2">📞 +91 98765 43210</li>
+                            <li class="mb-2">📍 Mumbai, India</li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="border-secondary my-4">
+                <p class="text-center mb-0 opacity-75">&copy; 2026 GoVibez Travel App | Designed with Bootstrap</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <script src="./JS/script.js"></script>
+</body>
+
+</html>
+

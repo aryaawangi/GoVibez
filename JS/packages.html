@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PackagesPage - GoVibez</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <nav class="navbar gv-navbar mt-4 mb-3" aria-label="Main navigation">
+                    <div class="container-fluid px-2">
+                        <a class="navbar-brand" href="../index.html">GoVibez</a>
+                        <ul class="nav gv-navbar-links align-items-center">
+                            <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../destination.html">Destinations</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="../packages.html">Packages</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../booking.html">Booking</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+                            <li class="nav-item"><a href="../signin.html" class="btn btn-outline-primary btn-sm">Login</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <section class="py-5 bg-white text-center">
+            <div class="container">
+                <h1 class="fw-bold">Travel Packages</h1>
+                <p class="lead">Choose Your Perfect Travel Plan with Best Price </p>
+            </div>
+        </section>
+        <div class="container">
+            <!-- <h2 class="text-center p-5 m-5 fw-bold">Featured Packages</h2> -->
+            <div class="row row-cols-1 md:row-cols-3 g-4">
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-left fw-bold">Goa Beach Packages</h4>
+                            <p class="card-text text-left">
+                                Duration: <i>5 Days / 4 Nights</i>
+                            </p>
+                            <h4 class="fg-success fw-bold">₹15000</h4>
+                            <button type="button" class="btn-solid theme-primary m-3" data-bs-toggle="dialog"
+                                data-bs-target="#instantDialog">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-left fw-bold">Manali Adventure Package</h4>
+                            <p class="card-text text-left">
+                                Duration: <i>7 Days / 5 Nights</i>
+                            </p>
+                            <h4 class="fg-success fw-bold">₹19000</h4>
+                            <button type="button" class="btn-solid theme-primary m-3" data-bs-toggle="dialog"
+                                data-bs-target="#instantDialog">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title text-left fw-bold">Kerala BackWater Package</h4>
+                            <p class="card-text text-left">
+                                Duration: <i>7 Days / 5 Nights</i>
+                            </p>
+                            <h4 class="fg-success fw-bold">₹17000</h4>
+                            <button type="button" class="btn-solid theme-primary m-3" data-bs-toggle="dialog"
+                                data-bs-target="#instantDialog">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <dialog class="dialog dialog-instant" id="instantDialog" aria-labelledby="instantDialogLabel">
+                    <div class="dialog-header">
+                        <h1 class="dialog-title fw-bold fg-success" id="instantDialogLabel">Book Your Packages</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+                    </div>
+
+
+                    <footer class="bg-inverse text-center fg-white pt-5 pb-2 mb-3 mt-3 w-100">
+                        <p>&copy; 2k26 GoVibez Travel App | Designed with Bootstrap</p>
+                    </footer>
+            </div>
+            <script type="module"
+                src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+                crossorigin="anonymous"></script>
+            <script src="./JS/script.js"></script>
+</body>
+
+</html>

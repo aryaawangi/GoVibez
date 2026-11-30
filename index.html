@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GoVibez — plan, book and enjoy unforgettable journeys across India and beyond.">
+    <title>GoVibez — Explore the World With Us</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container py-3">
+
+        <!-- ============ NAVBAR ============ -->
+        <nav class="navbar gv-navbar sticky-top mb-4" aria-label="Main navigation">
+            <div class="container-fluid px-2">
+                <a class="navbar-brand" href="index.html">GoVibez</a>
+                <ul class="nav gv-navbar-links align-items-center">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="JS/about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a href="signin.html" class="btn btn-outline-primary btn-sm">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- ============ HERO CAROUSEL ============ -->
+        <section class="gv-hero gv-reveal">
+            <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel"
+                data-bs-interval="5000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1600&q=80"
+                            class="d-block" alt="Scenic lake and mountains">
+                        <div class="gv-hero-overlay">
+                            <span class="badge bg-light text-dark mb-2 align-self-start">✨ Curated Journeys</span>
+                            <h1>Find Your Next<br>Great Adventure</h1>
+                            <p>Handpicked destinations, handpicked hotels and a booking experience that just works.</p>
+                            <div class="d-flex gap-2 mt-3 flex-wrap">
+                                <a href="destination.html" class="btn btn-primary btn-lg">Explore Destinations</a>
+                                <a href="packages.html" class="btn btn-outline-light btn-lg">View Packages</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80"
+                            class="d-block" alt="Mountain peaks">
+                        <div class="gv-hero-overlay">
+                            <span class="badge bg-light text-dark mb-2 align-self-start">🏔️ Mountain Escapes</span>
+                            <h1>Escape to the<br>Himalayas</h1>
+                            <p>Manali, Kashmir, Leh — snow, silence and stories you'll tell for years.</p>
+                            <div class="d-flex gap-2 mt-3 flex-wrap">
+                                <a href="destination.html" class="btn btn-primary btn-lg">Explore Destinations</a>
+                                <a href="packages.html" class="btn btn-outline-light btn-lg">View Packages</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80"
+                            class="d-block" alt="Beach and ocean">
+                        <div class="gv-hero-overlay">
+                            <span class="badge bg-light text-dark mb-2 align-self-start">🏖️ Beach Getaways</span>
+                            <h1>Sun, Sand &amp;<br>Sea Breeze</h1>
+                            <p>Goa, Kerala backwaters and more — book your perfect beach holiday today.</p>
+                            <div class="d-flex gap-2 mt-3 flex-wrap">
+                                <a href="destination.html" class="btn btn-primary btn-lg">Explore Destinations</a>
+                                <a href="packages.html" class="btn btn-outline-light btn-lg">View Packages</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gv-hero-controls">
+                <button class="btn btn-sm btn-light rounded-circle" type="button" data-bs-target="#heroCarousel"
+                    data-bs-slide="prev" aria-label="Previous slide">
+                    <span aria-hidden="true">&lsaquo;</span>
+                </button>
+                <div class="carousel-indicators d-flex gap-1">
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <button class="btn btn-sm btn-light rounded-circle" type="button" data-bs-target="#heroCarousel"
+                    data-bs-slide="next" aria-label="Next slide">
+                    <span aria-hidden="true">&rsaquo;</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ============ STATS ============ -->
+        <section class="gv-section">
+            <div class="gv-stats-band p-4 p-md-5 gv-reveal">
+                <div class="row text-center g-4">
+                    <div class="col-6 col-md-3">
+                        <div class="gv-stat-num" data-count="1200">0</div>
+                        <div class="opacity-75">Happy Travellers</div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="gv-stat-num" data-count="350">0</div>
+                        <div class="opacity-75">Destinations Covered</div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="gv-stat-num" data-count="98">0</div>
+                        <div class="opacity-75">% Satisfaction</div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="gv-stat-num" data-count="24">0</div>
+                        <div class="opacity-75">/7 Support</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ WHY GOVIBEZ ============ -->
+        <section class="gv-section">
+            <div class="container">
+                <div class="gv-section-title gv-reveal">
+                    <span class="eyebrow">Why GoVibez</span>
+                    <h2>Travel Made Effortless</h2>
+                    <p>Everything you need for a smooth trip — in one beautiful place.</p>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col gv-reveal">
+                        <div class="card gv-card h-100 text-center">
+                            <div class="card-body p-4">
+                                <div class="gv-feature-icon">🗓️</div>
+                                <h4 class="card-title">Easy Booking</h4>
+                                <p class="card-text">Book travel packages quickly with our simple, step-by-step booking system.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col gv-reveal">
+                        <div class="card gv-card h-100 text-center">
+                            <div class="card-body p-4">
+                                <div class="gv-feature-icon">🏨</div>
+                                <h4 class="card-title">Best Hotels</h4>
+                                <p class="card-text">We partner with top-rated hotels so you always get comfortable stays at affordable costs.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col gv-reveal">
+                        <div class="card gv-card h-100 text-center">
+                            <div class="card-body p-4">
+                                <div class="gv-feature-icon">🎧</div>
+                                <h4 class="card-title">24/7 Support</h4>
+                                <p class="card-text">Real humans, real help. Our travel support team is available round the clock.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ POPULAR DESTINATIONS ============ -->
+        <section class="gv-section" style="background: #fff;">
+            <div class="container">
+                <div class="gv-section-title gv-reveal">
+                    <span class="eyebrow">Destinations</span>
+                    <h2>Popular Destinations</h2>
+                    <p>From heritage cities to tropical beaches — start planning your next trip.</p>
+                    <a href="destination.html" class="btn btn-outline-primary mt-3">View All Destinations →</a>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col gv-reveal">
+                        <div class="card gv-card">
+                            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1280px-Taj_Mahal_%28Edited%29.jpeg"
+                                class="card-img-top" alt="Taj Mahal, Agra">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h4 class="card-title mb-0">Agra</h4>
+                                    <span class="gv-rating">★ 4.8</span>
+                                </div>
+                                <p class="card-text">Visit the Taj Mahal and explore the rich Mughal history of Agra.</p>
+                                <a href="destination.html" class="btn btn-outline-primary btn-sm">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col gv-reveal">
+                        <div class="card gv-card">
+                            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Goa beach">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h4 class="card-title mb-0">Goa</h4>
+                                    <span class="gv-rating">★ 4.7</span>
+                                </div>
+                                <p class="card-text">The ultimate tourist spot — sun-kissed beaches, forts and vibrant nightlife.</p>
+                                <a href="destination.html" class="btn btn-outline-primary btn-sm">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col gv-reveal">
+                        <div class="card gv-card">
+                            <img src="https://media.istockphoto.com/id/1135820309/photo/amber-fort-and-maota-lake-jaipur-rajasthan-india.jpg?s=612x612&w=0&k=20&c=raUKDB1Mris9Z7SjvuuTieZRzF2-CaKukGvTC8t1kuo="
+                                class="card-img-top" alt="Amber Fort, Jaipur">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h4 class="card-title mb-0">Jaipur</h4>
+                                    <span class="gv-rating">★ 4.6</span>
+                                </div>
+                                <p class="card-text">Explore the Pink City along with its magnificent forts and palaces.</p>
+                                <a href="destination.html" class="btn btn-outline-primary btn-sm">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FEATURED PACKAGES ============ -->
+        <section class="gv-section">
+            <div class="container">
+                <div class="gv-section-title gv-reveal">
+                    <span class="eyebrow">Packages</span>
+                    <h2>Featured Packages</h2>
+                    <p>Ready-made itineraries at prices that won't break the bank.</p>
+                    <a href="packages.html" class="btn btn-outline-primary mt-3">See All Packages →</a>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col gv-reveal">
+                        <div class="card gv-card">
+                            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Goa beach package">
+                            <div class="card-body">
+                                <h4 class="card-title fw-bold">Goa Beach Packages</h4>
+                                <p class="card-text mb-2">Duration: <i>5 Days / 4 Nights</i></p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="gv-badge-price">₹15,000</span>
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="dialog"
+                                        data-bs-target="#bookingDialog">Book Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col gv-reveal">
+                        <div class="card gv-card">
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Manali adventure package">
+                            <div class="card-body">
+                                <h4 class="card-title fw-bold">Manali Adventure Package</h4>
+                                <p class="card-text mb-2">Duration: <i>7 Days / 5 Nights</i></p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="gv-badge-price">₹19,000</span>
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="dialog"
+                                        data-bs-target="#bookingDialog">Book Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col gv-reveal">
+                        <div class="card gv-card">
+                            <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Kerala backwaters package">
+                            <div class="card-body">
+                                <h4 class="card-title fw-bold">Kerala Backwater Package</h4>
+                                <p class="card-text mb-2">Duration: <i>7 Days / 5 Nights</i></p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="gv-badge-price">₹17,000</span>
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="dialog"
+                                        data-bs-target="#bookingDialog">Book Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============ BOOKING DIALOG ============ -->
+            <dialog class="dialog dialog-instant" id="bookingDialog" aria-labelledby="bookingDialogLabel">
+                <div class="dialog-header">
+                    <div>
+                        <h5 class="dialog-title fw-bold mb-0" id="bookingDialogLabel">Book Your Package</h5>
+                        <small class="text-muted">Fill in your details and we'll confirm shortly.</small>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+                </div>
+                <form class="dialog-body gv-booking-form" novalidate>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="bkName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="bkName" placeholder="John Doe" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="bkEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="bkEmail" placeholder="name@example.com" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="bkPhone" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="bkPhone" placeholder="+91 98765 43210" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="bkDest" class="form-label">Destination</label>
+                            <select class="form-select" id="bkDest" required>
+                                <option value="" selected disabled>Choose one…</option>
+                                <option>Manali</option>
+                                <option>Norway</option>
+                                <option>Kashmir</option>
+                                <option>Goa</option>
+                                <option>Kerala</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="bkDate" class="form-label">Travel Date</label>
+                            <input type="date" class="form-control" id="bkDate" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="bkPax" class="form-label">Travellers</label>
+                            <select class="form-select" id="bkPax">
+                                <option>1 Traveller</option>
+                                <option selected>2 Travellers</option>
+                                <option>3 Travellers</option>
+                                <option>4+ Travellers</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-check mt-3">
+                        <input class="form-check-input" type="checkbox" id="bkTerms" required>
+                        <label class="form-check-label" for="bkTerms">
+                            I agree to the <a href="contact.html">terms &amp; conditions</a>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-success w-100 mt-4">Submit Booking Request</button>
+                </form>
+            </dialog>
+        </section>
+
+        <!-- ============ CTA BAND ============ -->
+        <section class="gv-section">
+            <div class="container">
+                <div class="gv-stats-band text-center p-5 gv-reveal">
+                    <h2 class="mb-3">Ready for your next adventure?</h2>
+                    <p class="opacity-75 mb-4">Join thousands of travellers who book smarter with GoVibez.</p>
+                    <a href="packages.html" class="btn btn-light btn-lg">Start Planning Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FOOTER ============ -->
+        <footer class="gv-footer mt-4">
+            <div class="container py-5">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <h5 class="mb-3">GoVibez</h5>
+                        <p class="mb-0">Your trusted travel companion for unforgettable journeys. Simple booking, best prices, 24/7 support.</p>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <h5>Explore</h5>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2"><a href="index.html">Home</a></li>
+                            <li class="mb-2"><a href="destination.html">Destinations</a></li>
+                            <li class="mb-2"><a href="packages.html">Packages</a></li>
+                            <li class="mb-2"><a href="booking.html">Booking</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <h5>Support</h5>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+                            <li class="mb-2"><a href="#">FAQs</a></li>
+                            <li class="mb-2"><a href="#">Cancellation</a></li>
+                            <li class="mb-2"><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h5>Get in Touch</h5>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2">📧 hello@govibez.com</li>
+                            <li class="mb-2">📞 +91 98765 43210</li>
+                            <li class="mb-2">📍 Mumbai, India</li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="border-secondary my-4">
+                <p class="text-center mb-0 opacity-75">&copy; 2026 GoVibez Travel App | Designed with Bootstrap</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <script src="./JS/script.js"></script>
+</body>
+
+</html>

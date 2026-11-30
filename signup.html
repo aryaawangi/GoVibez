@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp Form - GoVibez</title>
+    <meta name="description" content="GoVibez — plan, book and enjoy unforgettable journeys across India and beyond.">
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar gv-navbar sticky-top mb-4" aria-label="Main navigation">
+        <div class="container-fluid px-2">
+            <a class="navbar-brand" href="index.html">GoVibez</a>
+            <ul class="nav gv-navbar-links align-items-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
+                <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                <li class="nav-item"><a class="nav-link" href="JS/about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a href="signin.html" class="btn btn-outline-primary btn-sm">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    
+    <main class="gv-signup-main">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-6">
+                    <section class="gv-form-card gv-signup-card" aria-labelledby="signupHeading">
+                        <div class="text-center mb-4">
+                            <span class="gv-signup-eyebrow">WELCOME TO GOVIBEZ</span>
+                            <h1 class="mb-2" id="signupHeading">Create your account</h1>
+                            <p class="text-secondary mb-0">Sign up to start planning your next journey.</p>
+                        </div>
+                        <form id="signupForm">
+                            <div class="mb-3">
+                                <label for="fullName" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="fullName" name="fullName"
+                                    placeholder="Enter your full name" autocomplete="name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" name="email"
+                                    placeholder="name@example.com" autocomplete="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">Password</label>
+                                <input type="password" class="form-control" id="password" name="password"
+                                    placeholder="Create a password" autocomplete="new-password" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="confirmPassword" class="form-label">Confirm password</label>
+                                <input type="password" class="form-control" id="confirmPassword" name="confirmPassword"
+                                    placeholder="Re-enter your password" autocomplete="new-password" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Sign Up</button>
+                        </form>
+                        <p class="text-center mt-4 mb-0">Already have an account? <a href="signin.html">Sign in</a></p>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="gv-footer mt-4">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="mb-3">GoVibez</h5>
+                    <p class="mb-0">Your trusted travel companion for unforgettable journeys. Simple booking, best
+                        prices, 24/7 support.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>Explore</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="destination.html">Destinations</a></li>
+                        <li class="mb-2"><a href="packages.html">Packages</a></li>
+                        <li class="mb-2"><a href="booking.html">Booking</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>Support</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+                        <li class="mb-2"><a href="#">FAQs</a></li>
+                        <li class="mb-2"><a href="#">Cancellation</a></li>
+                        <li class="mb-2"><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Get in Touch</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li class="mb-2">📧 hello@govibez.com</li>
+                        <li class="mb-2">📞 +91 98765 43210</li>
+                        <li class="mb-2">📍 Mumbai, India</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <p class="text-center mb-0 opacity-75">&copy; 2026 GoVibez Travel App | Designed with Bootstrap</p>
+        </div>
+    </footer>
+
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <script src="./JS/script.js"></script>
+
+</body>
+
+</html>
